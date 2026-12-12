@@ -1,4 +1,4 @@
-# Airflow-Practice
+# Airflow-dags-lab
 
 A hands-on learning, building, and testing Apache Airflow data pipelines and DAGs.
 
